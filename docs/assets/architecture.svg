@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="INFINORA public architecture overview">
+  <style>
+    .t{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#e7eaf3}
+    .h{font-size:17px;font-weight:700}
+    .s{font-size:12.5px;fill:#aab2c8}
+    .box{fill:#121624;stroke:#2b3352;stroke-width:1.5}
+    .gov{fill:#1a1430;stroke:#7c5cff;stroke-width:2}
+    .mem{fill:#0f1d24;stroke:#22d3ee;stroke-width:2}
+    .ar{stroke:#5b6488;stroke-width:1.6;fill:none;marker-end:url(#m)}
+  </style>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6488"/></marker></defs>
+  <rect width="1000" height="640" rx="16" fill="#0b0d14"/>
+  <rect class="box" x="300" y="22" width="400" height="58" rx="10"/>
+  <text class="t h" x="500" y="47" text-anchor="middle">Founder · Control Center</text>
+  <text class="t s" x="500" y="67" text-anchor="middle">observe · approve (A2) · stop (kill switch)</text>
+  <path class="ar" d="M500 80v26"/>
+  <rect class="gov" x="40" y="108" width="920" height="92" rx="12"/>
+  <text class="t h" x="60" y="134">Governance Plane — outside the reach of AI workers</text>
+  <text class="t s" x="60" y="158">Constitution · Policy Engine: allowed (A0, A1 reported) · approval required (A2) · forbidden (A3) · no basis (held)</text>
+  <text class="t s" x="60" y="178">Budget Guard (reserve worst-case cost before every model call) · Approval Queue · Hash-chained Audit Log · Kill Switch</text>
+  <path class="ar" d="M500 200v24"/>
+  <rect class="box" x="40" y="226" width="920" height="110" rx="12"/>
+  <text class="t h" x="60" y="252">Company Kernel — the autonomous cycle</text>
+  <text class="t s" x="60" y="276">Observe → Discover → Review → Govern → Assign → Execute → Verify → Learn</text>
+  <text class="t s" x="60" y="298">Event-driven and resumable: wakes on new information, approvals or schedules; a verified wait is a valid outcome.</text>
+  <text class="t s" x="60" y="320">AI workers by role: CEO · Researcher · Engineer · Auditor (independent) · Knowledge Manager</text>
+  <path class="ar" d="M190 336v28"/><path class="ar" d="M500 336v28"/><path class="ar" d="M810 336v28"/>
+  <rect class="box" x="40" y="366" width="300" height="104" rx="12"/>
+  <text class="t h" x="60" y="392">Model Gateway</text>
+  <text class="t s" x="60" y="414">Provider adapters, swappable</text>
+  <text class="t s" x="60" y="434">Per-call cost metering (integer µUSD)</text>
+  <text class="t s" x="60" y="454">mock and real runs always labelled</text>
+  <rect class="box" x="350" y="366" width="300" height="104" rx="12"/>
+  <text class="t h" x="370" y="392">Capability Gateway</text>
+  <text class="t s" x="370" y="414">Registry of tools, skills, MCP, APIs</text>
+  <text class="t s" x="370" y="434">Maturity tracked from "designed"</text>
+  <text class="t s" x="370" y="454">to "used by a worker and verified"</text>
+  <rect class="box" x="660" y="366" width="300" height="104" rx="12"/>
+  <text class="t h" x="680" y="392">Isolated Execution</text>
+  <text class="t s" x="680" y="414">Sandboxed containers per task</text>
+  <text class="t s" x="680" y="434">No network by default</text>
+  <text class="t s" x="680" y="454">Executor ≠ verifier</text>
+  <path class="ar" d="M500 470v26"/>
+  <rect class="mem" x="40" y="498" width="920" height="110" rx="12"/>
+  <text class="t h" x="60" y="524">Company Memory — system of record, not an LLM session</text>
+  <text class="t s" x="60" y="548">PostgreSQL state · knowledge with status (official policy ≠ learned knowledge ≠ corrections) · append-only audit</text>
+  <text class="t s" x="60" y="570">Git repository as constitutional memory: constitution, decisions (ADRs), code</text>
+  <text class="t s" x="60" y="592">Any model session can end; the company continues from durable state.</text>
+</svg>

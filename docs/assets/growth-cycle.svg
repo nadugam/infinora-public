@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-label="INFINORA growth cycle">
+  <style>.t{font-family:Segoe UI,Helvetica,Arial,sans-serif;fill:#e7eaf3}.h{font-size:15px;font-weight:700}.s{font-size:12px;fill:#aab2c8}</style>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7c5cff"/></marker>
+  </defs>
+  <rect width="760" height="520" rx="16" fill="#0b0d14"/>
+  <circle cx="380" cy="262" r="178" fill="none" stroke="url(#ink)" stroke-width="3" stroke-dasharray="6 7"/>
+  <text class="t h" x="380" y="252" text-anchor="middle">Built to Evolve</text>
+  <text class="t s" x="380" y="274" text-anchor="middle">every loop passes governance,</text>
+  <text class="t s" x="380" y="292" text-anchor="middle">budget and independent review</text>
+  <g>
+    <rect x="300" y="56" width="160" height="56" rx="10" fill="#121624" stroke="#7c5cff"/>
+    <text class="t h" x="380" y="80" text-anchor="middle">Discover</text><text class="t s" x="380" y="99" text-anchor="middle">work, tech, ventures</text>
+    <rect x="540" y="150" width="170" height="56" rx="10" fill="#121624" stroke="#7c5cff"/>
+    <text class="t h" x="625" y="174" text-anchor="middle">Research</text><text class="t s" x="625" y="193" text-anchor="middle">fact-check, compare</text>
+    <rect x="540" y="320" width="170" height="56" rx="10" fill="#121624" stroke="#7c5cff"/>
+    <text class="t h" x="625" y="344" text-anchor="middle">Build &amp; Operate</text><text class="t s" x="625" y="363" text-anchor="middle">isolated, budgeted</text>
+    <rect x="300" y="414" width="160" height="56" rx="10" fill="#121624" stroke="#22d3ee"/>
+    <text class="t h" x="380" y="438" text-anchor="middle">Verify</text><text class="t s" x="380" y="457" text-anchor="middle">independent auditor</text>
+    <rect x="50" y="320" width="170" height="56" rx="10" fill="#121624" stroke="#22d3ee"/>
+    <text class="t h" x="135" y="344" text-anchor="middle">Learn</text><text class="t s" x="135" y="363" text-anchor="middle">knowledge + corrections</text>
+    <rect x="50" y="150" width="170" height="56" rx="10" fill="#121624" stroke="#22d3ee"/>
+    <text class="t h" x="135" y="174" text-anchor="middle">Acquire Capability</text><text class="t s" x="135" y="193" text-anchor="middle">tools → usable skills</text>
+  </g>
+  <g fill="none" stroke="#7c5cff" stroke-width="2" marker-end="url(#m)">
+    <path d="M462 92 Q520 105 560 146"/><path d="M640 208 Q660 262 640 316"/><path d="M560 378 Q520 420 464 438"/>
+    <path d="M298 438 Q240 420 200 380"/><path d="M120 318 Q100 262 120 210"/><path d="M200 146 Q240 105 298 92"/>
+  </g>
+</svg>

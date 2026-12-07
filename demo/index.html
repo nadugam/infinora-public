@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>INFINORA — Governed Company Cycle (mock demo)</title>
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<div class="mock-banner" role="note">MOCK DEMO · synthetic data · no real AI is called · costs are computed, not billed</div>
+<header class="hero">
+  <div class="brand">INFINORA</div>
+  <div class="tagline">Built to Evolve. Born to Create.</div>
+  <p class="lede">A miniature, fully offline version of the governed cycle every INFINORA AI worker runs inside:
+  discovery, independent review, permission grades, pre-spend budget reservation, a hash-chained audit log and a founder kill switch.</p>
+</header>
+<main>
+  <section class="panel">
+    <h2>1 · Pick a scenario</h2>
+    <div id="scenarios" class="scenarios"></div>
+    <p id="scenario-desc" class="muted"></p>
+  </section>
+  <section class="panel">
+    <h2>2 · Company cycle</h2>
+    <ol id="pipeline" class="pipeline"></ol>
+    <div class="outcome">Outcome: <strong id="outcome">—</strong></div>
+  </section>
+  <div class="grid">
+    <section class="panel">
+      <h2>Timeline</h2>
+      <ul id="timeline" class="timeline"></ul>
+    </section>
+    <section class="panel">
+      <h2>Budget Guard</h2>
+      <div class="meter"><div id="meter-fill" class="meter-fill"></div></div>
+      <p id="budget-text" class="muted"></p>
+      <table class="calls"><thead><tr><th>Role</th><th>Purpose</th><th>Reserved</th><th>Settled</th></tr></thead><tbody id="calls"></tbody></table>
+      <h2>Founder approvals</h2>
+      <ul id="approvals" class="plain"></ul>
+    </section>
+  </div>
+  <section class="panel">
+    <h2>Audit log (append-only, SHA-256 hash chain)</h2>
+    <div class="actions">
+      <button id="tamper" type="button">Tamper with entry #2</button>
+      <button id="verify" type="button">Verify chain</button>
+      <span id="verify-result" class="badge">—</span>
+    </div>
+    <div class="scroll"><table class="audit"><thead><tr><th>#</th><th>Actor</th><th>Event</th><th>Hash</th><th>Prev</th></tr></thead><tbody id="audit"></tbody></table></div>
+  </section>
+  <section class="panel">
+    <h2>Workers and capability maturity</h2>
+    <p class="muted">Code existing is not the same as an AI worker being able to use it. Assignment only uses capabilities at <em>connected_to_worker</em> or above.</p>
+    <div id="caps" class="caps"></div>
+  </section>
+</main>
+<footer>INFINORA public demo · synthetic data only · source in <code>demo/</code></footer>
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

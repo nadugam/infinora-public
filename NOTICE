@@ -1,0 +1,20 @@
+INFINORA public portfolio
+Copyright 2026 Jaehyun Choi (INFINORA)
+
+LICENSE SCOPE
+
+1. Apache License 2.0 (see LICENSE) applies ONLY to source code in:
+     demo/   scripts/   .github/workflows/
+   Each source code file carries the header "SPDX-License-Identifier: Apache-2.0".
+
+2. NOT licensed under the Apache License (all rights reserved):
+   - the INFINORA name, logo and slogan ("Built to Evolve. Born to Create.");
+   - brand artwork in docs/assets/ (header.svg, architecture.svg, growth-cycle.svg).
+   They may not be used to imply endorsement by, or affiliation with, INFINORA.
+
+3. Written content (README.md, README.ko.md, SECURITY.md, docs/*.md) and the demo
+   screenshots in docs/assets/*.png are not licensed under the Apache License. They may
+   be quoted with attribution to INFINORA.
+
+This repository is an independent public portfolio. It does not contain INFINORA's private
+company runtime, its source code, its internal records or any credentials.

@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: Apache-2.0
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  demo-and-scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Demo tests
+        working-directory: demo
+        run: node --test test/*.test.js
+      - name: Demo scenarios
+        working-directory: demo
+        run: node cli.js --all --tamper
+      - name: Public content scan (tracked files and full history)
+        run: |
+          node scripts/scan-public.mjs
+          node scripts/scan-public.mjs --history

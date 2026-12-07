@@ -1,0 +1,13 @@
+{
+  "name": "infinora-governed-cycle-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline, dependency-free demo of INFINORA's governed autonomous company cycle (mock execution only).",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node cli.js --all",
+    "test": "node --test test/*.test.js",
+    "serve": "node serve.js"
+  }
+}
