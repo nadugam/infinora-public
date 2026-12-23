@@ -69,6 +69,13 @@ const ALLOWED_HOSTS = new Set([
   'localhost',
   'www.w3.org',
 ]);
+// Official pages docs/channel-privacy.md has to link to. Exact pages, so no other link to these hosts passes.
+const ALLOWED_PAGES = new Set([
+  'www.youtube.com/t/terms',
+  'policies.google.com/privacy',
+  'security.google.com/settings/security/permissions',
+  'developers.google.com/terms/api-services-user-data-policy',
+]);
 const THIS_REPO = /^github\.com\/nadugam\/infinora-public(\.git)?([/#?].*)?$/i;
 
 function scanText(name, text, findings) {
@@ -88,6 +95,11 @@ function scanText(name, text, findings) {
       if (hit) findings.push(`${where} deny-listed term #${n + 1}`);
     });
     for (const m of line.matchAll(/https?:\/\/([^\s/"'<>)]+)([^\s"'<>)]*)/g)) {
+      // Only as a whole Markdown link target or a bare address: a quote or bracket can cut `m` short.
+      const before = line.slice(0, m.index);
+      const after = line.slice(m.index + m[0].length);
+      const whole = before.endsWith('](') ? after.startsWith(')') : /^(\s|$)/.test(after);
+      if (whole && ALLOWED_PAGES.has(m[0].replace(/^https:\/\//, ''))) continue;
       const host = m[1].toLowerCase().replace(/:[0-9]+$|:\$\{[a-z]+\}$/i, '');
       if (!ALLOWED_HOSTS.has(host)) findings.push(`${where} link to non-allowlisted host ${host}`);
       else if (host === 'github.com' && !THIS_REPO.test(`${host}${m[2]}`)) {
@@ -147,7 +159,7 @@ if (history) {
     count++;
   }
   // Author/committer identities must be no-reply addresses; anything else is reported as an e-mail.
-  const noreply = /[A-Za-z0-9._%+-]+@users\.noreply\.github\.com|\bnoreply@anthropic\.com/g;
+  const noreply = /[A-Za-z0-9._%+-]+@users\.noreply\.github\.com|\bnoreply@(?:anthropic|github)\.com/g;
   for (const line of git('log', '--all', '--format=%an%x09%ae%x09%cn%x09%ce%x09%s%x09%b').toString().split('\n')) {
     if (line) scanText('commit-metadata', line.replace(noreply, '<noreply>'), findings);
   }
